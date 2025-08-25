@@ -1,0 +1,52 @@
+reanzly/
+  apps/
+    web/                    # next.js app router
+      app/
+        (marketing)/
+        dashboard/
+        analyze/
+        reports/
+        compare/
+        settings/
+        api/                # next api routes for auth and thin proxies
+      components/
+      lib/
+      styles/
+      middleware.ts
+      next.config.mjs
+      tailwind.config.ts
+      tsconfig.json
+    extension/              # chrome firefox mv3
+      src/
+      manifest.json
+  services/
+    api/                    # fastapi
+      src/
+        main.py
+        routers/
+          scans.py
+          reports.py
+          compare.py
+          alerts.py
+          auth.py
+        core/
+        models/
+        schemas/
+        workers/            # rq celery or custom
+    detector/               # signatures and ml helpers
+      signatures/
+      rules/
+      ml/
+  packages/
+    ui/                     # shared react components if any
+    config/                 # eslint tsconfig prettier
+  infra/
+    docker/
+    k8s/
+    terraform/
+    scripts/
+  docs/
+    architecture/
+    developer-manual/
+    user-manual/
+    api-reference/
